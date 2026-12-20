@@ -1,0 +1,17 @@
+{
+  "scripts": {
+    "dev": "vite --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "latest",
+    "framer-motion": "^15.0.3",
+    "lucide-react": "^1.94.0",
+    "react": "latest",
+    "react-dom": "latest",
+    "recharts": "^3.11.3",
+    "tailwindcss": "^4.3.5",
+    "vite": "latest"
+  },
+  "type": "module"
+}
